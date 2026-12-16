@@ -1,7 +1,7 @@
 # datax-data-analyst-internship-task2
 # Superstore Sales & Profitability Analysis (Tableau)
 
-**Live Interactive Dashboard:** [View on Tableau Public](PASTE_YOUR_TABLEAU_PUBLIC_URL_HERE)
+**Live Interactive Dashboard:** [View on Tableau Public](https://public.tableau.com/app/profile/nareshwar.perer.s)
 
 ![Superstore Executive Dashboard](Superstore_Executive_Dashboard.png)
 
